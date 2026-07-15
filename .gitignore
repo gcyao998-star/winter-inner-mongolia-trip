@@ -1,0 +1,5 @@
+# Keep original, full-resolution travel photos local.
+照片/
+
+# macOS metadata
+.DS_Store
